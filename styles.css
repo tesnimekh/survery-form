@@ -1,0 +1,101 @@
+
+ *{
+   margin:0;
+   padding:0;
+   box-sizing:border-box;
+ }
+ body{
+   background-image:linear-gradient(180deg,rgba(0,150,120, 0.5)),url(https://img.freepik.com/premium-photo/minimalist-library-books-dark-green_1177187-74304.jpg?w=360 );
+   font-family: 'Poppins', sans-serif;
+   color:#DDDDDD;
+ }
+ header{
+   text-align:center;
+   padding:10px 9px;
+   background-image:linear-gradient(180deg,rgba(0,150,120, 0.5)),url(https://img.freepik.com/premium-photo/minimalist-library-books-dark-green_1177187-74304.jpg?w=360 );
+   margin:20px;
+ }
+ #title{
+  color:#D1DDDD;
+  margin-bottom:10px;
+  font-size:3em;
+ }
+ #description{
+  color:#D1DDDD ;
+  margin-top:0px;
+  font-size:0.9em;
+ }
+.container{
+ background:rgba(12,54,56,0.95);
+ margin: auto;
+ margin-bottom:40px;
+ width:60%;
+ padding:20px 50px 10px 50px;
+ border-radius:10px;
+ 
+}
+label ,legend{
+  display:block;
+  margin-top:15px;
+  font-size:1.3rem;
+  padding:10px;
+  font-family: "Outfit", sans-serif;
+  font-weight: bold;
+}
+input,select, textarea{
+ padding:10px;
+ width:100%;
+ margin:9px 0px;
+ border-radius:5px;
+ border:3px solid #ccc;
+ transition:border-color 0.3s ease;
+}
+input:focus,select:focus,textarea:focus{
+border-color:rgba(10,100,20,0.5);
+outline: none;
+}
+input[type="submit"]{
+margin:auto;
+padding:10px;
+width:100%;
+
+}
+textarea{
+  resize:non;
+  height:160px;
+  font-size:0.8em;
+  margin-bottom:50px;
+}
+select{
+background:rgba(10, 18, 22, 0.5);
+color:#ccc;
+}
+input[type="radio"],input[type="checkbox"]{
+width:auto;
+margin:9px;
+display: inline-block;
+ min-height: 1.25rem;
+ min-width: 1.25rem;
+ margin-top:5px;
+}
+.space{
+  margin-bottom:30px;
+}
+input[type="submit"]{
+  width:90%;
+  margin:10px 20px 40px 20px;
+  font-weight: bold;
+  background:rgba(10, 18, 22, 0.7);
+  border:1px solid #ccc;
+  color:#ccc;
+  padding:15px;
+  }
+  input[type="submit"]:hover{
+    background-color:rgba(10, 20, 22, 0.4);
+    border-color:rgba(10, 18, 22, 0.7);
+  }
+
+
+
+
+

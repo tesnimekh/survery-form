@@ -1,0 +1,91 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+  <title>survey form</title>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <header class="header">
+   <h1 id="title">Library survey</h1>
+   <p id="description">Help us we imorove your local library!<p>
+     </header>
+    <div class="container">
+      
+     <form id="survey-form" method="POST" action='https://register-demo.freecodecamp.org'>
+       <div class="text">
+       <label for="name"  id="name-label">
+        Name <input id="name"type="text" required nmae="name" placeholder="your name">
+       </label>
+       <label for="email" id="email-label">
+         Email<input id="email" type="email" required name="email" placeholder="your email">
+       </label>
+       <label for="number" id="number-label"> 
+         Age<input id="number" type="number" max="120" min="7" placeholder="your age">
+       </label>
+       <legend> 
+         How often do you visit the library?
+         <label for="c1">
+           <input type="checkbox" 
+           checked id="c1"name="c1" value="c1">I never went
+         </label>
+         <label for="c2"> 
+           <input type="checkbox" name="c2" id="c2" value="c2" >
+           Less then five times
+         </label>
+         <label for="c3">
+           <input type="checkbox"name="c3"    id="c3" value="c3">More then five times
+         </label>
+       </legend>
+       </div>
+
+       <div>
+         
+        <label>
+          Do you easily find the books you are looking for?
+          <br>
+          <div class="space"></div>
+         <input type="radio" checked name="1"  value="1"/>Always
+        </label>
+         <label>
+           <input type="radio" name="1" value="2"/>Sometime
+        </label>
+         <label>
+           <input type="radio" name="1"  value="3"/>Rarely
+        </label>
+         <label>
+           <input type="radio" name="1"  value="4"/>Never
+        </label>
+       </div>
+        <div>
+          <label for="materails" >
+       What type of materials do you use the most?  
+       <select id="dropdown">
+         <option value="">select one</option>
+         <option value="1">Printed books </option>
+         <option value="2">E-books</option>
+         <option value="3">Magazines
+</option>
+         <option value="4">Other resources</option>
+       </select>
+       </label>
+       </div>
+       <div>
+       <label for="intrest">
+         Write your intrest about books:
+         <textarea id="intrest" name="intrest" rows="3" cols="30" placeholder="my intrest..."></textarea>
+       </label>
+       </div>
+       <div>
+         <input type="submit" id="submit" value="submit">
+       </div>
+     </form>
+     </div>
+  </body>
+</html>
+
